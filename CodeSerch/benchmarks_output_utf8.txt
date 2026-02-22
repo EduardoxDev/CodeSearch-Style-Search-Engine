@@ -1,0 +1,1 @@
+﻿ok  	github.com/user/codesearch/benchmarks	0.394s [no tests to run]
